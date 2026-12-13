@@ -250,7 +250,10 @@ Adjust the filenames to match the files actually present in your repository.
 streamlit run app.py
 ```
 
-After the command starts successfully, Streamlit displays a local URL in the terminal. Open that URL in a web browser to use the application.
+After the command starts successfully, Streamlit displays a local URL in the terminal. Open that URL in a web browser to use the application. It'll look something like this:
+<div align="center">
+  <img src="images/streamlit.PNG" alt="output" width="500">
+</div>
 
 ### Run the notebook
 
