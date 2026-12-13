@@ -165,6 +165,9 @@ joblib.dump(best_model, "model.pkl")
 > **Reported accuracy: 90.5% (0.905)**
 
 Accuracy is the proportion of test observations that the model classified correctly. It is a useful initial metric, but it does not show how well the model identifies the churn class specifically.
+<div align="center">
+  <img src="images/model_performance.PNG" alt="output" width="500">
+</div>
 
 ## 10. Streamlit Application
 
@@ -178,6 +181,9 @@ The prediction interface accepts the following customer details:
 - MonthlyCharges
 
 The application applies the same gender encoding used during training (Female = 1, Male = 0), transforms the input with the saved scaler, and passes the transformed values to the saved SVC model. It then presents the predicted churn class (**Churn** or **Not Churn**).
+<div align="center">
+  <img src="images/streamlit.PNG" alt="output" width="500">
+</div>
 
 <!-- TODO: add screenshots of the app and any input validation details after checking app.py -->
 
@@ -251,9 +257,6 @@ streamlit run app.py
 ```
 
 After the command starts successfully, Streamlit displays a local URL in the terminal. Open that URL in a web browser to use the application. It'll look something like this:
-<div align="center">
-  <img src="images/streamlit.PNG" alt="output" width="500">
-</div>
 
 ### Run the notebook
 
